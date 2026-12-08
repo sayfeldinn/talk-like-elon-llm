@@ -110,7 +110,7 @@ Only the last commit before the deadline is graded. Submit the Team ID and repo 
 | Stage | Owner | State |
 | --- | --- | --- |
 | 1 · repo, contract, base model | Seif | done |
-| 1 · service skeleton (`/health`, `/chat`, validation, CORS) | Seif | next PR |
+| 1 · service skeleton (`/health`, `/chat`, validation, CORS) | Seif | done |
 | 1 · notebook runs end to end on dummy data | Seif | next PR |
 | 1 · devcontainer + `requirements.txt` baseline | Seif (handover to Refaat) | next PR |
 | 1 · transcripts + extraction script | Moatasem | in progress |
