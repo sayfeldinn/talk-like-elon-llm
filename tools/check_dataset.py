@@ -76,7 +76,9 @@ def check_pair(index: int, pair: dict, errors: list[str], warnings: list[str]) -
 
 
 def check_duplicates(pairs: list[dict], errors: list[str]) -> None:
-    questions = [p.get("question", "").strip().lower() for p in pairs]
+    questions = [
+        pair.get("question", "").strip().lower() for pair in pairs if isinstance(pair, dict)
+    ]
     for text, count in Counter(questions).items():
         if count > 1 and text:
             errors.append(f"duplicate question x{count}: {text[:80]!r}")
@@ -85,6 +87,8 @@ def check_duplicates(pairs: list[dict], errors: list[str]) -> None:
 def check_near_duplicates(pairs: list[dict], warnings: list[str]) -> None:
     seen: list[tuple[int, str]] = []
     for index, pair in enumerate(pairs):
+        if not isinstance(pair, dict):
+            continue
         answer = pair.get("answer", "").strip()
         if not answer:
             continue
@@ -120,8 +124,14 @@ def check_splits(pairs: list[dict], splits: dict, errors: list[str]) -> None:
         errors.append(f"{len(missing)} pairs are in no split, first: {sorted(missing)[:10]}")
 
     # The split must be by source page: no source may appear on two sides.
-    sources = {name: {pairs[i]["source"] for i in indices} for name, indices in
-               (("train", train), ("val", val), ("test", test))}
+    sources = {
+        name: {
+            pairs[i]["source"]
+            for i in indices
+            if isinstance(pairs[i], dict) and "source" in pairs[i]
+        }
+        for name, indices in (("train", train), ("val", val), ("test", test))
+    }
     for a, b in (("train", "val"), ("train", "test"), ("val", "test")):
         shared = sources[a] & sources[b]
         if shared:
@@ -165,7 +175,10 @@ def main() -> int:
             return 2
         check_splits(pairs, splits, errors)
 
-    print(f"{args.dataset}: {len(pairs)} pairs, {len({p.get('source') for p in pairs})} sources")
+    print(
+        f"{args.dataset}: {len(pairs)} pairs, "
+        f"{len({p.get('source') for p in pairs if isinstance(p, dict)})} sources"
+    )
     if splits:
         print(
             "split: "
