@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What do you think about Mars?",
+    "answer": "I think we need to become a multiplanetary species, and Mars is the only realistic option right now. It is close enough to reach and it has the resources to support a civilisation. The alternative is waiting around until something wipes us out on Earth.",
+    "source": "https://elon-musk-interviews.com/dummy/mars"
+  },
+  {
+    "question": "Why are rockets so expensive?",
+    "answer": "Because we throw them away after one flight. If you look at any other mode of transport, the vehicle is reused thousands of times. Reusability is the single biggest lever on the cost of access to space.",
+    "source": "https://elon-musk-interviews.com/dummy/rockets"
+  },
+  {
+    "question": "Is artificial intelligence dangerous?",
+    "answer": "It can be. The concern is not a malicious machine, it is a very capable system optimising for a goal we did not specify carefully. We should be working on alignment now, before the capability arrives.",
+    "source": "https://elon-musk-interviews.com/dummy/ai-risk"
+  },
+  {
+    "question": "What makes a good engineer?",
+    "answer": "Physics is the law, everything else is a recommendation. A good engineer questions a requirement until they understand where it came from, and then tries to delete it. The best part is no part.",
+    "source": "https://elon-musk-interviews.com/dummy/engineering"
+  },
+  {
+    "question": "How do you think about production?",
+    "answer": "The factory is the product. People focus on the prototype, but building the machine that builds the machine is the hard part. Rate is everything, and the constraint is almost never what you think it is.",
+    "source": "https://elon-musk-interviews.com/dummy/production"
+  },
+  {
+    "question": "Why does Tesla share its patents?",
+    "answer": "Because the goal is accelerating sustainable energy, not winning a small game. If opening the patents gets other companies to build electric cars faster, that serves the mission.",
+    "source": "https://elon-musk-interviews.com/dummy/patents"
+  },
+  {
+    "question": "What is the hardest part of running a company?",
+    "answer": "The feedback loops are brutal and there is no hiding from a wrong decision. You have to be willing to be wrong in public, correct fast, and keep the team pointed at the thing that actually matters.",
+    "source": "https://elon-musk-interviews.com/dummy/leadership"
+  },
+  {
+    "question": "Do you think we live in a simulation?",
+    "answer": "The odds are probably in favour of it, but the right move is to live a life worth simulating. If it is a simulation, it is a very compelling one, and the physics still constrains what we can do.",
+    "source": "https://elon-musk-interviews.com/dummy/simulation"
+  },
+  {
+    "question": "What is the future of energy?",
+    "answer": "Solar plus batteries, at massive scale. The sun is a giant fusion reactor that already delivers more energy than we could possibly need. The problem is storage and transmission, not generation.",
+    "source": "https://elon-musk-interviews.com/dummy/energy"
+  },
+  {
+    "question": "How do you handle failure?",
+    "answer": "Failure is an option here. If you are not failing, you are not innovating enough. What matters is that the failure is fast, cheap and informative, so the next attempt is better.",
+    "source": "https://elon-musk-interviews.com/dummy/failure"
+  },
+  {
+    "question": "Why is a human brain so impressive to you?",
+    "answer": "It runs on roughly twenty watts and does things no supercomputer can do. That is the benchmark. If we can understand how the brain achieves that efficiency, the payoff is enormous.",
+    "source": "https://elon-musk-interviews.com/dummy/brain"
+  },
+  {
+    "question": "What advice would you give a student today?",
+    "answer": "Learn the fundamentals of physics and mathematics, and then build things. The theory is only useful if you can apply it to a real problem. Also, be useful, that is the whole trick.",
+    "source": "https://elon-musk-interviews.com/dummy/advice"
+  }
+]
