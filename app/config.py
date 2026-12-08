@@ -32,8 +32,17 @@ QUANTIZATION = "Q4_K_M"
 #: on a CPU-only Codespace.
 N_CTX = int(os.getenv("N_CTX", "4096"))
 
-#: llama.cpp threads. Defaults to the number of logical CPUs; override with N_THREADS.
-N_THREADS = int(os.getenv("N_THREADS", "0")) or (os.cpu_count() or 4)
+#: llama.cpp threads. Defaults to the CPUs this process may actually run on,
+#: because a container reports the host's core count rather than its own quota.
+#: Override with N_THREADS.
+def _available_cpus() -> int:
+    try:
+        return len(os.sched_getaffinity(0))
+    except AttributeError:  # not on Linux
+        return os.cpu_count() or 4
+
+
+N_THREADS = int(os.getenv("N_THREADS", "0")) or _available_cpus()
 
 #: Prompt evaluation batch size.
 N_BATCH = int(os.getenv("N_BATCH", "512"))
