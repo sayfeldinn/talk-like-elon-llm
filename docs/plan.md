@@ -116,8 +116,25 @@ Only the last commit before the deadline is graded. Submit the Team ID and repo 
 | 1 · transcripts + extraction script | Moatasem | in progress |
 | 1 · UI | Refaat | in progress |
 | 2 · `data/elon_qa.json` freeze | Moatasem | rule-based baseline ready for review |
-| 3 · real fine-tune | Seif | waiting on Stage 2 |
-| 3 · UI against a live API | Refaat | waiting on a public GGUF |
-| 4 · Q4\_K\_M export + Hugging Face | Seif | waiting on Stage 3 |
-| 4 · Codespaces latency run | Refaat | waiting on Stage 4 |
-| 5 · report | everyone | waiting |
+| 3 · real fine-tune | Seif | a Kaggle T4 run trained and exported; the rerun with the corrected evaluation settings picks up the numbers |
+| 3 · UI against a live API | Refaat | a public GGUF is on Hugging Face now, so the UI can be built against it |
+| 4 · Q4\_K\_M export + Hugging Face | Seif | file published; model card fills in once the rerun's metrics land |
+| 4 · Codespaces latency run | Refaat | waiting on the metrics run |
+| 5 · report | everyone | model-side numbers come with the rerun |
+
+### Run log (model side)
+
+Observations from the first real Kaggle run, kept because the report has to explain them:
+
+- **Training** completed on a T4 with the configured 90 steps and LoRA r=16 on all attention and MLP
+  projections. The exact loss, GPU and wall-clock numbers land in `eval/results.json` with the rerun.
+- **The GGUF export lands in a sibling directory.** `save_pretrained_gguf("artifacts/gguf")` writes the
+  quantized file to `artifacts/gguf_gguf/`; the notebook now searches both and asserts it found something.
+- **Greedy decoding loops without a repetition penalty.** With `temperature=0` and no penalty, both the
+  base and the fine-tuned model repeat a sentence until `max_tokens`. The service passes
+  `repeat_penalty=1.1`; the evaluation now decodes the same way, otherwise the metrics would measure
+  the decoder rather than the model.
+- **Latency is linear in tokens and dominated by thread count.** On this 6-core laptop, Q4\_K\_M
+  generates ~10 tokens/s on 6 threads and ~8 tok/s on 12, with answers of 20–40 tokens after the
+  penalty, so a request is a few seconds. A Codespace with 2 vCPUs will do better than that relative
+  to a 4 GB laptop GPU, but the UI should still expect single-digit tokens per second.
