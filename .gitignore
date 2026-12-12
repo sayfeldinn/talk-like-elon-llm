@@ -35,3 +35,6 @@ Thumbs.db
 
 # Local scratch
 /tmp/
+
+# Raw transcript cache from tools/build_dataset.py
+data/raw/
