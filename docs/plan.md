@@ -115,7 +115,7 @@ Only the last commit before the deadline is graded. Submit the Team ID and repo 
 | 1 · devcontainer + `requirements.txt` baseline | Seif (handover to Refaat) | done |
 | 1 · transcripts + extraction script | Moatasem | in progress |
 | 1 · UI | Refaat | in progress |
-| 2 · `data/elon_qa.json` freeze | Moatasem | waiting |
+| 2 · `data/elon_qa.json` freeze | Moatasem | rule-based baseline ready for review |
 | 3 · real fine-tune | Seif | waiting on Stage 2 |
 | 3 · UI against a live API | Refaat | waiting on a public GGUF |
 | 4 · Q4\_K\_M export + Hugging Face | Seif | waiting on Stage 3 |
