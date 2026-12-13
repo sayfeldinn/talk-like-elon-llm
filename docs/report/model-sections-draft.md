@@ -47,10 +47,10 @@ The loss curve (`eval/loss_curve.png`) drops from 4.4 to ~1.4 within the first 1
 flat to the end, with the per-step noise you expect at batch 2. No upward drift, so the short run did
 not overfit.
 
-**Reproducibility:** we ran the exact pipeline twice. Both runs report the same final loss
-(1.6708) and the exported files are near-identical — the second upload deduplicated about two thirds
-of the 2 GB file against the first. The metrics in Section 4 that differ between the two runs differ
-because the evaluation sampled different questions, not because training is unstable.
+**Reproducibility:** we ran the exact pipeline twice with the same configuration and seed. Both runs
+report the same final training loss (1.6708), and where the two runs' metrics differ, the cause is the
+evaluation sample — the earlier run's 25 questions happened to come from one interview, which is what
+prompted the stratified selection described in Section 4 — not training instability.
 
 ![training loss](loss_curve.png)
 
