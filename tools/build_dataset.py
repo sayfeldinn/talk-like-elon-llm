@@ -1,26 +1,4 @@
-#!/usr/bin/env python3
-"""Build data/elon_qa.json from the English transcripts on elon-musk-interviews.com.
 
-The site is a WordPress blog, so the full transcripts come from the public
-WordPress REST API. Every transcript labels each speaker with a bold name
-(``<strong>Bill Maher:</strong> ...``), which is what makes rule-based
-question/answer extraction reliable:
-
-1. split a transcript into speaker turns,
-2. for every Elon turn, take the interviewer turn immediately before it,
-3. keep the last question sentence of that turn (the one Elon actually answers),
-4. filter out short answers, stage directions and timestamps,
-5. drop duplicate questions, keeping the longest answer.
-
-This produces a reproducible baseline dataset. It is deliberately mechanical:
-no external AI API is used to build it, so the whole pipeline stays offline and
-the report can describe exactly how every pair was produced.
-
-Usage:
-    python tools/build_dataset.py                     # write data/elon_qa.json
-    python tools/build_dataset.py --dry-run           # print stats only
-    python tools/build_dataset.py --refresh           # ignore the raw cache
-"""
 
 from __future__ import annotations
 
@@ -51,6 +29,23 @@ MAX_ANSWER = 1200
 SPEAKER_TAG = re.compile(r"<(strong|b)>\s*([^<:]{1,40}):\s*</\1>", re.I)
 TIMESTAMP = re.compile(r"^\(\s*(?:…\s*)?\d{1,2}:\d{2}(?::\d{2})?\s*\)\s*")
 BROKEN_MARKERS = re.compile(r"\((?:…\s*)?\d{1,2}:\d{2}(?::\d{2})?\)")
+# Notes that describe the video, not Elon's words: "(35:00)", "(15:40 – 16:17)",
+# "(Applause)", "(showing)". Removed from answers, questions and transcripts.
+STAGE_NOTE = re.compile(
+    r"\((?:…\s*)?\d{1,2}:\d{2}(?::\d{2})?(?:\s*[–-]\s*\d{1,2}:\d{2}(?::\d{2})?)?\s*\)"
+    r"|\((?:applause|laughter|laughs?|showing[^)]*|cheering|inaudible|crosstalk|music|silence|reads? aloud[^)]*)\)",
+    re.I,
+)
+# A speaker label hidden inside Elon's turn, e.g. "... Joe Rogan: But what ..."
+HIDDEN_LABEL = re.compile(r"\b[A-Z][A-Za-z.\-]+(?: [A-Z][A-Za-z.\-]+)?: ")
+# Editor's notes about a clip ("A documentary sequence about ...").
+EDITOR_NOTE = re.compile(r"documentary sequence", re.I)
+# Parenthetical stage note in the answer, e.g. "(to the person in charge of the screen)".
+SCREEN_ANSWER = re.compile(r"\(to [^)]{0,120}\)", re.I)
+# Questions that only make sense with the video on screen.
+SCREEN_QUESTION = re.compile(r"^\s*this (is|was)\b|\b(shown|on screen)\b", re.I)
+# "(…)" marks a gap in the transcript: the sentences on either side were joined by the source.
+SPLICE_MARK = re.compile(r"\(…\)|\(\.\.\.\)")
 STAGE_DIRECTION = re.compile(
     r"\[(?:music|laughter|applause|inaudible|silence|crosstalk|cheering)[^\]]*\]", re.I
 )
@@ -140,6 +135,11 @@ def is_elon(speaker: str) -> bool:
     return "elon" in speaker.lower()
 
 
+def strip_notes(text: str) -> str:
+    """Remove timestamps and stage notes such as (Applause) from the middle of a text."""
+    return re.sub(r"\s+", " ", STAGE_NOTE.sub(" ", text)).strip()
+
+
 def extract_pairs(post: dict) -> list[dict]:
     source = post["link"].replace(ORIGINAL_HOST, CANONICAL_HOST)
     pairs: list[dict] = []
@@ -153,10 +153,14 @@ def extract_pairs(post: dict) -> list[dict]:
         question = last_question(turns[index - 1][1])
         if question is None:
             continue
+        question = strip_notes(question)
+        question = re.sub(r"^\([^)]{0,120}\)\s*", "", question)  # leading "(repeating ...)" etc.
 
         answer = TIMESTAMP.sub("", answer)
         answer = STAGE_DIRECTION.sub(" ", answer)
         answer = BROKEN_MARKERS.sub(" ", answer)
+        answer = strip_notes(answer)
+        answer = HIDDEN_LABEL.split(answer, maxsplit=1)[0]  # cut where another speaker starts
         answer = re.sub(r"\s+", " ", answer).strip()
 
         if not (MIN_QUESTION <= len(question) <= MAX_QUESTION):
@@ -166,6 +170,12 @@ def extract_pairs(post: dict) -> list[dict]:
         if STAGE_DIRECTION.search(question) or BROKEN_MARKERS.search(question):
             continue
         if WEAK_QUESTION.search(question.strip()):
+            continue
+        if SCREEN_QUESTION.search(question):
+            continue
+        if EDITOR_NOTE.search(answer) or SCREEN_ANSWER.search(answer):
+            continue
+        if SPLICE_MARK.search(answer):
             continue
 
         pairs.append({"question": question, "answer": answer, "source": source})
@@ -189,6 +199,22 @@ def dedupe(pairs: list[dict]) -> list[dict]:
 # --------------------------------------------------------------------------- #
 # Split
 # --------------------------------------------------------------------------- #
+EXCLUDE_FILE = Path("data/test_exclusions.txt")
+
+
+def norm_question(text: str) -> str:
+    """Compare questions ignoring case, punctuation and spacing."""
+    return " ".join(re.sub(r"\W+", " ", text.lower()).split())
+
+
+def load_exclusions(path: Path) -> frozenset[str]:
+    """Questions listed in data/test_exclusions.txt, one per line. Lines starting with # are notes."""
+    if not path.exists():
+        return frozenset()
+    lines = [line.strip() for line in path.read_text(encoding="utf-8").splitlines()]
+    return frozenset(norm_question(line) for line in lines if line and not line.startswith("#"))
+
+
 def make_splits(pairs: list[dict], seed: int = SEED) -> dict:
     """Split by source page, growing the test split until it has >= 50 pairs."""
     by_source: dict[str, list[int]] = {}
@@ -241,6 +267,10 @@ def main() -> int:
 
     pairs = dedupe(every_pair)
     print(f"after dedupe        : {len(pairs)}")
+
+    excluded = load_exclusions(EXCLUDE_FILE)
+    pairs = [p for p in pairs if norm_question(p["question"]) not in excluded]
+    print(f"excluded questions  : {len(excluded)} listed in {EXCLUDE_FILE}, now {len(pairs)} pairs")
     print(f"distinct sources    : {len({p['source'] for p in pairs})}")
 
     lengths = [len(p["answer"]) for p in pairs]
@@ -257,14 +287,16 @@ def main() -> int:
         f"split               : train {len(splits['train'])} | "
         f"val {len(splits['val'])} | test {len(splits['test'])}"
     )
+    if len(splits["test"]) < 50:
+        print("WARNING: test split has fewer than 50 pairs, the contract asks for at least 50")
 
     if args.dry_run:
         print("dry run, nothing written")
         return 0
 
     args.out.parent.mkdir(parents=True, exist_ok=True)
-    args.out.write_text(json.dumps(pairs, indent=1, ensure_ascii=False) + "\n")
-    args.splits.write_text(json.dumps(splits, indent=1) + "\n")
+    args.out.write_text(json.dumps(pairs, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    args.splits.write_text(json.dumps(splits, indent=1) + "\n", encoding="utf-8")
     print(f"wrote {args.out} and {args.splits}")
     return 0
 
