@@ -109,6 +109,7 @@ Every question is answered on its own. The service never keeps conversation hist
 The interface only needs the two endpoints above. It keeps the API base URL in one place, sends
 `max_new_tokens` and `temperature`, displays `latency_ms` for every answer, and shows a readable
 error when the request fails or the host is unreachable.
+
 ## 5. Ownership at the seams
 
 | File | Owner | Seam |
