@@ -1,0 +1,61 @@
+{
+  "base": {
+    "model": "base",
+    "rouge_l": 0.1201,
+    "semantic_similarity": 0.2667,
+    "avg_words": 59.5,
+    "avg_tokens": 77.4,
+    "avg_latency_s": 1.89,
+    "tokens_per_s": 42.0,
+    "perplexity": 20.33
+  },
+  "finetuned": {
+    "model": "fine-tuned (fp16/4-bit)",
+    "rouge_l": 0.1436,
+    "semantic_similarity": 0.2701,
+    "avg_words": 89.9,
+    "avg_tokens": 110.6,
+    "avg_latency_s": 2.71,
+    "tokens_per_s": 40.2,
+    "perplexity": 17.19
+  },
+  "quantized": {
+    "model": "fine-tuned Q4_K_M (CPU)",
+    "rouge_l": 0.1405,
+    "semantic_similarity": 0.2294,
+    "avg_words": 37.6,
+    "avg_tokens": 45.5,
+    "avg_latency_s": 6.76,
+    "tokens_per_s": 6.2,
+    "perplexity": 15.82,
+    "size_mb": 2019
+  },
+  "training": {
+    "base_model": "unsloth/Llama-3.2-3B-Instruct",
+    "dataset": "elon_qa.json",
+    "n_train": 270,
+    "n_val": 45,
+    "n_test": 55,
+    "lora_r": 16,
+    "lora_alpha": 16,
+    "lora_dropout": 0.0,
+    "warmup_steps": 5,
+    "seed": 3407,
+    "n_eval_questions": 25,
+    "learning_rate": 0.0002,
+    "per_device_batch": 2,
+    "grad_accum": 4,
+    "max_steps": 90,
+    "max_seq_length": 1024,
+    "gpu": "Tesla T4",
+    "peak_vram_gb": 9.58,
+    "train_minutes": 2.87,
+    "train_loss": 1.6708,
+    "run_at": "2026-12-13 02:04"
+  },
+  "artifacts": {
+    "gguf": "talk-like-elon-llama-3.2-3b.Q4_K_M.gguf",
+    "gguf_mb": 2019,
+    "merged_16bit_mb": 6443
+  }
+}
