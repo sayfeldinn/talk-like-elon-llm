@@ -138,7 +138,11 @@ Observations from the first real Kaggle run, kept because the report has to expl
   generates ~10 tokens/s on 6 threads and ~8 tok/s on 12, with answers of 20–40 tokens after the
   penalty, so a request is a few seconds. A Codespace with 2 vCPUs will do better than that relative
   to a 4 GB laptop GPU, but the UI should still expect single-digit tokens per second.
-- **A few questions point at whatever was on screen.** 2 of the 55 test questions ("*refers to the
-  sequence shown before*") have no subject in the text, so no model can answer them. The evaluation
-  picks the first 25 questions that stand alone; the rest stay in the training data. `check_dataset.py`
-  now warns about them.
+- **Evaluation questions are picked, not the first N.** The pairs are stored in date order, so the
+  first held-out questions all come from one 2015 interview; with whole interviews on one side of the
+  split (55 test pairs over 6 interviews), that set would describe one conversation rather than the
+  model. The evaluation now excludes 13 of the 55 test pairs — 2 questions that refer to something on
+  screen, 11 whose gold answer contains a transcript editing note — and round-robins across the
+  remaining interviews, so the 25 evaluation questions come from 6 different interviews. Excluded
+  pairs stay in training and test; only the evaluation sample is filtered. `check_dataset.py` warns
+  about both patterns.
