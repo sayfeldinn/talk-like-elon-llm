@@ -116,15 +116,27 @@ Only the last commit before the deadline is graded. Submit the Team ID and repo 
 | 1 · transcripts + extraction script | Moatasem | in progress |
 | 1 · UI | Refaat | in progress |
 | 2 · `data/elon_qa.json` freeze | Moatasem | rule-based baseline ready for review |
-| 3 · real fine-tune | Seif | a Kaggle T4 run trained and exported; the rerun with the corrected evaluation settings picks up the numbers |
+| 3 · real fine-tune | Seif | **done** (90 steps on a T4, loss 1.67, 2.9 min) |
+| 3 · evaluation + blind rating | Seif + everyone | automated metrics done; **blind rating sheet needs all three of us** |
 | 3 · UI against a live API | Refaat | a public GGUF is on Hugging Face now, so the UI can be built against it |
-| 4 · Q4\_K\_M export + Hugging Face | Seif | file published; model card fills in once the rerun's metrics land |
-| 4 · Codespaces latency run | Refaat | waiting on the metrics run |
-| 5 · report | everyone | model-side numbers come with the rerun |
+| 4 · Q4\_K\_M export + Hugging Face | Seif | final file uploading with the metrics card |
+| 4 · Codespaces latency run | Refaat | ready: the public model + `docs/plan.md` reference run |
+| 5 · report | everyone | Sections 3–5 drafted with final numbers in `docs/report/model-sections-draft.md` |
 
 ### Run log (model side)
 
-Observations from the first real Kaggle run, kept because the report has to explain them:
+Final numbers, from `eval/results.json` of the committed run:
+
+| Model | ROUGE-L | Semantic similarity | Perplexity | Size | Tokens/s |
+| --- | --- | --- | --- | --- | --- |
+| base | 0.1201 | 0.2667 | 20.33 | — | 42.0 |
+| fine-tuned | 0.1436 | 0.2701 | 17.19 | 6 443 MB | 40.2 |
+| fine-tuned Q4\_K\_M (CPU) | 0.1405 | 0.2294 | 15.82 | 2 019 MB | 6.2 |
+
+Training: Tesla T4, 90 steps, 2.9 minutes, loss 1.6708, peak VRAM 9.6 GB, 24.3 M trainable
+parameters (0.75 %). The evaluation ran on 25 held-out questions from 6 interviews.
+
+Observations from the runs, kept because the report has to explain them:
 
 - **Training** completed on a T4 with the configured 90 steps and LoRA r=16 on all attention and MLP
   projections. The exact loss, GPU and wall-clock numbers land in `eval/results.json` with the rerun.
