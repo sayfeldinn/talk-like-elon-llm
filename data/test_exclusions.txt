@@ -1,0 +1,9 @@
+# Context-dependent questions found in the 20-pair review.
+# They stay in train, but are removed from test.
+And what was the weight distribution?
+What kind of devices?
+It could. Do you entertain that?
+So, like when can I go?
+How many houses do you believe could end up having this type of roofing?
+Was there any specific thing or was it just inevitability of our future?
+United States oscillating between establishing and destroying dictatorships. It's like a metro… is that a metro?

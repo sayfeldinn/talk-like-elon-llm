@@ -180,6 +180,11 @@
   "source": "https://elon-musk-interviews.com/2021/01/13/lex-fridmans-artificial-intelligence-podcast-ii/"
  },
  {
+  "question": "Do you think consciousness, understanding consciousness, is within reach of science or the scientific method?",
+  "answer": "We can dramatically improve our understanding of consciousness. I would be hard pressed to say that we understand anything with complete accuracy, but can we dramatically improve our understanding of consciousness? I believe the answer is yes.",
+  "source": "https://elon-musk-interviews.com/2021/01/13/lex-fridmans-artificial-intelligence-podcast-ii/"
+ },
+ {
   "question": "Does it need to have some of these human qualities like consciousness, maybe a body, maybe a fear of mortality, capacity to love, those kinds of silly human things?",
   "answer": "It’s different. There’s the scientific method which I very much believe in where something is true to the degree that it is testable so, and otherwise you’re really just talking about preferences or untestable beliefs or that kind of thing. So it ends up being somewhat of a semantic question where we are conflating a lot of things with the word intelligence. If we parse them out and say, are we headed towards the future where an A.I. will be able to outthink us in every way, then the answer is unequivocally yes.",
   "source": "https://elon-musk-interviews.com/2021/01/13/lex-fridmans-artificial-intelligence-podcast-ii/"
@@ -200,6 +205,11 @@
   "source": "https://elon-musk-interviews.com/2021/01/21/ted-talk-2017-english/"
  },
  {
+  "question": "But isn’t it true that pretty much every auto manufacturer has announced serious electrification plans for the short- to medium-term future?",
+  "answer": "Yeah. Yeah. I think almost every automaker has some electric vehicle program. They vary in seriousness. Some are very serious about transitioning entirely to electric, and some are just dabbling in it. And some, amazingly, are still pursuing fuel cells, but I think that won’t last much longer. Chris Anderson : But isn’t there a sense, though, Elon, where you can now just declare victory and say, you know, “We did it.” Let the world electrify, and you go on and focus on other stuff?",
+  "source": "https://elon-musk-interviews.com/2021/01/21/ted-talk-2017-english/"
+ },
+ {
   "question": "Could you apply these tunnels to use for this Hyperloop idea you released a few years ago?",
   "answer": "Yeah, so we’ve been sort of puttering around with the Hyperloop stuff for a while. We built a Hyperloop test track adjacent to SpaceX, just for a student competition, to encourage innovative ideas in transport. And it actually ends up being the biggest vacuum chamber in the world after the Large Hadron Collider by volume. So it was quite fun to do that, but it was kind of a hobby thing. And then we think we might – so we’ve built a little pusher car to push the student pods, but we’re going to try seeing how fast we can make the pusher go if it’s not pushing something. So, we’re cautiously optimistic we’ll be able to be faster than the world’s fastest bullet train even in a .8-mile stretch.",
   "source": "https://elon-musk-interviews.com/2021/01/21/ted-talk-2017-english/"
@@ -207,11 +217,6 @@
  {
   "question": "How fast does it actually go?",
   "answer": "Well, when it’s running at full speed, you can’t actually see the cells without a strobe light. They’re just blur.",
-  "source": "https://elon-musk-interviews.com/2021/01/21/ted-talk-2017-english/"
- },
- {
-  "question": "How many houses do you believe could end up having this type of roofing?",
-  "answer": "I think eventually almost all houses will have a solar roof. The thing is to consider the time scale here to be probably on the order of 40 or 50 years. So, on average, a roof is replaced every 20 to 25 years. But you don’t start replacing all roofs immediately. But eventually, if you say were to fast-forward to say 15 years from now, it will be unusual to have a roof that does not have solar.",
   "source": "https://elon-musk-interviews.com/2021/01/21/ted-talk-2017-english/"
  },
  {
@@ -240,13 +245,13 @@
   "source": "https://elon-musk-interviews.com/2021/01/21/ted-talk-2017-english/"
  },
  {
-  "question": "There’s obviously autopilot in Model S right now. (showing the video) What are we seeing here?",
-  "answer": "So, this is using only cameras and GPS. There’s no LIDAR or radar being used here. This is just using passive optical, which is essentially what a person uses. The whole road system is meant to be navigated with passive optical or cameras, and so once you solve cameras or vision, then autonomy is solved. If you don’t solve vision, it’s not solved. So that’s why our focus is so heavily on having a vision neural net that’s very effective for road conditions.",
+  "question": "So, the new cars being sold right now have eight cameras in them. They can’t yet do what that showed. When will they be able to?",
+  "answer": "I think we’re still on track for being able to go cross-country from LA to New York by the end of the year, fully autonomous.",
   "source": "https://elon-musk-interviews.com/2021/01/21/ted-talk-2017-english/"
  },
  {
-  "question": "This is cool. OK, from a really badass picture to a kind of less badass picture. (Showing) This is just a cute house from “Desperate Housewives” or something. What on earth is going on here?",
-  "answer": "Well, this illustrates the picture of the future that I think is how things will evolve. You’ve got an electric car in the driveway. If you look in between the electric car and the house, there are actually three Powerwalls stacked up against the side of the house, and then that house roof is a solar roof. So that’s an actual solar glass roof.",
+  "question": "There’s obviously autopilot in Model S right now. What are we seeing here?",
+  "answer": "So, this is using only cameras and GPS. There’s no LIDAR or radar being used here. This is just using passive optical, which is essentially what a person uses. The whole road system is meant to be navigated with passive optical or cameras, and so once you solve cameras or vision, then autonomy is solved. If you don’t solve vision, it’s not solved. So that’s why our focus is so heavily on having a vision neural net that’s very effective for road conditions.",
   "source": "https://elon-musk-interviews.com/2021/01/21/ted-talk-2017-english/"
  },
  {
@@ -255,18 +260,18 @@
   "source": "https://elon-musk-interviews.com/2021/01/21/ted-talk-2017-english/"
  },
  {
+  "question": "We can’t see that much of it, but it doesn’t look like just a little friendly neighborhood truck. It looks kind of badass. What sort of semi is this?",
+  "answer": "This is a heavy-duty, long-range semi-truck. It’s the highest weight capability and with long-range. Essentially it’s meant to alleviate the heavy-duty trucking loads. And this is something which people do not today think is possible. They think the truck doesn’t have enough power or it doesn’t have enough range, and then with the Tesla Semi, we want to show that no, an electric truck actually can out-torque any diesel semi. And if you had a tug-of-war competition, the Tesla Semi will tug the diesel semi uphill.",
+  "source": "https://elon-musk-interviews.com/2021/01/21/ted-talk-2017-english/"
+ },
+ {
   "question": "Who has said he doesn’t really believe in climate change, and there’s a lot of people out there who think you shouldn’t be doing that. They’d like you to walk away from that. What would you say to them?",
-  "answer": "Well, I think that first of all, I’m just on two advisory councils where the format consists of going around the room and asking people’s opinion on things, and so there’s like a meeting every month or two. That’s the sum total of my contribution. But I think to the degree that there are people in the room who are arguing in favor of doing something about climate change or social issues, — I’ve used the meetings I’ve had thus far to argue in favor of immigration and in favor of climate change. (Applause) And if I hadn’t done that, that wasn’t on the agenda before. So maybe nothing will happen, but at least the words were said.",
+  "answer": "Well, I think that first of all, I’m just on two advisory councils where the format consists of going around the room and asking people’s opinion on things, and so there’s like a meeting every month or two. That’s the sum total of my contribution. But I think to the degree that there are people in the room who are arguing in favor of doing something about climate change or social issues, — I’ve used the meetings I’ve had thus far to argue in favor of immigration and in favor of climate change. And if I hadn’t done that, that wasn’t on the agenda before. So maybe nothing will happen, but at least the words were said.",
   "source": "https://elon-musk-interviews.com/2021/01/21/ted-talk-2017-english/"
  },
  {
   "question": "Why do we need to build a city on Mars with a million people on it in your lifetime, which I think is kind of what you’ve said you’d love to do?",
   "answer": "I think it’s important to have a future that is inspiring and appealing. I just think there have to be reasons that you get up in the morning and you want to live. Like, why do you want to live? What’s the point? What inspires you? What do you love about the future? And if we’re not out there, if the future does not include being out there among the stars and being a multiplanet species, I find that it’s incredibly depressing if that’s not the future that we’re going to have.",
-  "source": "https://elon-musk-interviews.com/2021/01/21/ted-talk-2017-english/"
- },
- {
-  "question": "Wow. So, you mentioned the Semi, and I think you’re planning to announce this in September, but I’m curious whether there’s anything you could show us today?",
-  "answer": "I will show you a teaser shot of the truck. (showing) It’s alive.",
   "source": "https://elon-musk-interviews.com/2021/01/21/ted-talk-2017-english/"
  },
  {
@@ -335,6 +340,11 @@
   "source": "https://elon-musk-interviews.com/2021/02/09/the-joe-rogan-experience-1169-elon-musk-iv-english/"
  },
  {
+  "question": "There’s no way to create some sort of a magnetic something or another that allows you to float?",
+  "answer": "Technically, yes. You could have a strong enough magnet, but that magnet would be so strong that you would create a lot of trouble.",
+  "source": "https://elon-musk-interviews.com/2021/02/09/the-joe-rogan-experience-1169-elon-musk-iv-english/"
+ },
+ {
   "question": "Underground magnet roads?",
   "answer": "Yeah. Otherwise, you’re going to really create a lot of trouble because there are metal things.",
   "source": "https://elon-musk-interviews.com/2021/02/09/the-joe-rogan-experience-1169-elon-musk-iv-english/"
@@ -367,11 +377,6 @@
  {
   "question": "And this is when you had those cool Roadsters with the T-top?With a target top?",
   "answer": "Yeah. We had like a — It was a highly modified Elise chassis. The body was all completely different. By the way, that was a super dumb strategy that we actually did because we-",
-  "source": "https://elon-musk-interviews.com/2021/02/24/the-joe-rogan-experience-1169-elon-musk-v-english/"
- },
- {
-  "question": "And what was the weight distribution?",
-  "answer": "It was about 50 — Well, there were different versions of the car. So, it’s about 55% on the rear.",
   "source": "https://elon-musk-interviews.com/2021/02/24/the-joe-rogan-experience-1169-elon-musk-v-english/"
  },
  {
@@ -555,6 +560,11 @@
   "source": "https://elon-musk-interviews.com/2021/03/08/axel-springer-award-2020-pioneers-talk-english/"
  },
  {
+  "question": "Of many public . How do you explain taking this risk to shareholders?",
+  "answer": "I don’t know. I mean, frankly, I think there’s probably a lot of risks associated with Tesla. And if a low-risk situation is what an investor wants, I would recommend not investing in Tesla.",
+  "source": "https://elon-musk-interviews.com/2021/03/08/axel-springer-award-2020-pioneers-talk-english/"
+ },
+ {
   "question": "Or do you even look at totally new energy sources that go beyond that?",
   "answer": "I mean, I feel quite comfortable in predicting that the vast majority of Earth’s electricity generation will be solar and electric, solar and wind, I should say. Wind has actually been… – I’ve been surprised just how good wind has gotten. Wind power is extremely low cost. In fact, a lot of the best wind turbines are made in Germany. So, the numbers are extremely good. That needs to be paired with large battery packs in order to buffer the wind power because the wind speed changes. And sometimes it doesn’t blow wind. But people want steady electricity; they don’t want to have just have electricity when the wind’s blowing. So, you have to pair wind turbines with large battery packs. And the same is with solar. You’ve got to buffer the solar panels. Obviously, it’s no sun at night, and sometimes it’s very cloudy.",
   "source": "https://elon-musk-interviews.com/2021/03/08/axel-springer-award-2020-pioneers-talk-english/"
@@ -595,11 +605,6 @@
   "source": "https://elon-musk-interviews.com/2021/03/10/elon-musk-on-how-to-build-the-future-interview-with-sam-altman-english/"
  },
  {
-  "question": "So, like when can I go?",
-  "answer": "Okay. At this point, I am certain there is a way. I am certain that success is one of the possible outcomes for establishing a self-sustaining Mars colony, a growing Mars colony. I’m certain that that is possible, whereas until maybe a few years ago, I was not sure that success was even one of the possible outcomes. Some meaningful number of people going to Mars, I think this is potentially something that can be accomplished in about ten years. Maybe sooner, maybe nine years. I need to make sure that SpaceX doesn’t die between now and then and that I don’t die, or if I do die, that someone takes over who will continue that.",
-  "source": "https://elon-musk-interviews.com/2021/03/10/elon-musk-on-how-to-build-the-future-interview-with-sam-altman-english/"
- },
- {
   "question": "What do you allocate most of your time to?",
   "answer": "My time is mostly split between SpaceX and Tesla, and of course, I try to spend part of every week at OpenAI. So I spend basically half a day at OpenAI most weeks, and then I have some OpenAI stuff that happens during the week. But other than that, it’s really Space X and Tesla.",
   "source": "https://elon-musk-interviews.com/2021/03/10/elon-musk-on-how-to-build-the-future-interview-with-sam-altman-english/"
@@ -620,38 +625,13 @@
   "source": "https://elon-musk-interviews.com/2021/03/10/elon-musk-on-how-to-build-the-future-interview-with-sam-altman-english/"
  },
  {
-  "question": "(refers to the sequence shown before) Yeah, that was one of the craziest things you did?",
-  "answer": "Yeah, well, I was with Peter Thiel, one of my co-founders of PayPal. We were actually just driving up Sand Hill Road. We were going to visit Michael Moritz at Sequoia Capital. And Peter asked me, like, so what can this car do? And then the famous last words I said: “Watch this.” And I floored and did a lane change, and the back wheels broke loose, and the car spun around. And then we hit the embankment and knocked the car into the air, which continued spinning like a discus, like three feet in the air – bam – landed going the original direction – it was like in a movie – and blew out the suspension and I drove to the side of the road. I was like, holy cow. That was crazy. After that, I took driving lessons on the McLaren because it’s a difficult car to drive.",
-  "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
- },
- {
   "question": "And you want to keep them away from regular schools?",
   "answer": "No, I just didn’t see that the regular schools… they weren’t doing the things that I thought should be done. Like, you know, those two principals, they weren’t adhering to those principles. So I thought, well, let’s see what we can do. Maybe creating a school will be better. And actually, I hired a teacher from the school they were at, who also agreed with me that there was a better way to do it.",
   "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
  },
  {
-  "question": "Are you a very prudent driver nowadays?",
-  "answer": "I think I’m a fairly prudent driver. Yes. (15:40 – 16:17) A documentary sequence about Elon Musk in Chinese, translation not available",
-  "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
- },
- {
   "question": "Because it seems that you have broken many rules. But what are some of the rules that you will abide by?",
   "answer": "I want to be useful. And I want to be able to look back and say that my actions had a good effect on the world.",
-  "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
- },
- {
-  "question": "Because sometimes, they will easily go to the daydreaming part or the wishful thinking part. What’s the balance between imagination and, you know, pragmatism, basically?",
-  "answer": "I do think that in terms of creating a company, what Edison said, which was like, ‘it’s 1% inspiration, 99% perspiration’, is true. So, a lot of it in creating a company is execution. You start off with an idea, and that idea is mostly wrong. And then you adapt that idea and keep refining it. And you listen to criticism. Some criticism you discard – you try to discard the wrong criticism – try to listen to the correct criticism, and then engage in sort of recursive self-improvement, in constantly refining it and making it better. And you have to work super hard – that’s very important. And then just keep iterating on a loop, which says, am I doing something useful for other people? Because that’s what a company is supposed to do. You know, a company is just a group of people gathered together to produce a product or service. And a company should only exist if that product or service is truly useful to customers. (29:03 – 29:15) A documentary sequence about Elon Musk in Chinese, translation not available",
-  "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
- },
- {
-  "question": "Because there are so many brilliant ideas around the world. How could you keep focused on the things you’re doing instead of being distracted by so many other good ideas?",
-  "answer": "There’s a lot of opportunity in electrification of cars, of aircraft, and of boats, and I think there’s a particular opportunity for a supersonic vertical takeoff and landing electric jet. That’s something I’d love to do at some point in the future if time allows. (23:41 – 24:44) A documentary sequence about Elon Musk in Chinese, translation not available",
-  "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
- },
- {
-  "question": "Did you make up your mind to be someone great, someone, who can leave a legacy in history for all humanity?",
-  "answer": "No, I never thought so. Actually, when I was a kid, I didn’t know what I would do when I grew up. I just wanted to be involved in things that were on the cutting edge, the fun things that were affecting the future of the world. But I didn’t think anything great would happen at all. (10:56 – 11:26) A documentary sequence about Elon Musk in Chinese, translation not available",
   "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
  },
  {
@@ -665,11 +645,6 @@
   "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
  },
  {
-  "question": "Everyone laughed at him and said, you know, why can’t you be concerned about something more pragmatic, basically. So you are the guy who is worrying about maybe another, you know, Millennials away that we need to move to another planet?",
-  "answer": "Well, it’s not moving to another planet. It’s being multi-planet. We’re still going to be on Earth, but we’ll have Mars too. And we want to become a spacefaring civilization and a multi-planet species and ultimately be out there exploring the stars. I think that’s a much more exciting future than a future where we are forever confined to Earth until some eventual extinction event. (07:33 – 08:00) A documentary sequence about Elon Musk in Chinese, translation not available",
-  "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
- },
- {
   "question": "Have they surprised you in a way of their innovative thinking?",
   "answer": "Yeah, it seems to be going pretty well. I mean, the kids really love going to school. I think that’s a good sign. You know, I mean, I hated going to school when I was a kid; it was torture. So the fact that they actually think vacations are too long as they want to go back to school… Yeah, exactly.",
   "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
@@ -677,11 +652,6 @@
  {
   "question": "How could you reconcile it?",
   "answer": "It’s not exactly a contradiction because I always say it’s important for civilization to be a multi-planet species. So it’s not like an escape from Earth, and then we will leave Earth and try to go to Mars or something like that.",
-  "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
- },
- {
-  "question": "How did that work out?",
-  "answer": "It worked out pretty well in the end. I mean, we ended up growing the business, and it ended up getting sold for about 300 million dollars. (13:31 – 13:56) A documentary sequence about Elon Musk in Chinese, translation not available",
   "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
  },
  {
@@ -705,36 +675,6 @@
   "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
  },
  {
-  "question": "Or you have been used to that and lost the excitement?",
-  "answer": "You know, in my case, it’s a little tricky because I am always looking for what’s wrong. In order to make the car better, I always have to be actually thinking very critically. And so when I see the car, I see all the things that I think need to be fixed to make it better. And so it’s certainly easy to lose the sense of wonder or just see the flaws. But it’s a difficult thing to reconcile because if you want to make something better, then you must analyze it for the flaws. But then that kind of prevents the enjoyment of it. It’s a difficult dichotomy. (01:52 – 02:17) A documentary sequence about Elon Musk in Chinese, translation not available",
-  "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
- },
- {
-  "question": "Smashing the apartment?",
-  "answer": "No. But sleep was difficult. (18:45 – 18:53) A documentary sequence about Elon Musk in Chinese, translation not available",
-  "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
- },
- {
-  "question": "So what was reading to you at that time?",
-  "answer": "Well, this is, of course, back in the days before the video games, and TV wasn’t very good either. And I was actually for quite a while the youngest and the smallest in class. And my parents moved a lot, so I went through six different schools, so it was difficult to make friends, and then one year and then you’d be in a new school the next. So books certainly were something that I found comforting, and I would read all the time, just all the time, you know, morning to night. (09:36 – 09:55) A documentary sequence about Elon Musk in Chinese, translation not available",
-  "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
- },
- {
-  "question": "This is from preschool?",
-  "answer": "I don’t know. The school is only one year old. They like it.",
-  "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
- },
- {
-  "question": "What was it like to have a check like that?",
-  "answer": "Yeah, that was awesome. In fact, they mailed a check, and there’s just a check in the mail, which is kind of crazy because it’s this giant check in the mail. (14:25 – 14:40) A documentary sequence about Elon Musk in Chinese, translation not available",
-  "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
- },
- {
-  "question": "What was your reaction to that piece of news?",
-  "answer": "You know, I said, I love you. Which I don’t think is a normal response for NASA contracting officers. That was good. And then a few days later, we closed the Tesla financing round on the last hour of the last day when it was possible, which was 6 pm Christmas Eve 2008. (19:48 – 20:15) A documentary sequence about Elon Musk in Chinese, translation not available",
-  "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
- },
- {
   "question": "Why could this make people happier?",
   "answer": "It’s pretty, it’s a beautiful car. It does a few things. Like when you approach the car, it senses that you’re coming, and the handles extend, and it kind of prepares for you to come, and it’s almost like a pet.",
   "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
@@ -742,6 +682,11 @@
  {
   "question": "Why don’t we concentrate on saving the planet instead of, you know, having the back door open?",
   "answer": "Well, I do think that 99% of our efforts should be focused on Earth. And really, 99.9% of our effort is focused on Earth. But I do think it’s worth saying: ‘Okay, let’s take 1% and try to establish a self-sustaining city on Mars and make life multi-planetary.’ And I think there’s a couple of good reasons for that. First of all, there’s always the possibility that there could be some terrible thing that happens on Earth that we maybe don’t anticipate. If you look at the fossil record and the fact that there’ve been five major extinction events in the last 500 million years, and what happened to the dinosaurs. They used to be here; they’re not around anymore. So that’s kind of the defensive argument. And then there’s what I call maybe the inspiration argument, the excitement. Building a city on Mars would just be this incredible adventure, that there be things in life that are exciting and inspiring that when you wake up in the morning, you’re like, yes, I’m glad to be alive. And I think having this great adventure would be like that.",
+  "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
+ },
+ {
+  "question": "Yeah, that was one of the craziest things you did?",
+  "answer": "Yeah, well, I was with Peter Thiel, one of my co-founders of PayPal. We were actually just driving up Sand Hill Road. We were going to visit Michael Moritz at Sequoia Capital. And Peter asked me, like, so what can this car do? And then the famous last words I said: “Watch this.” And I floored and did a lane change, and the back wheels broke loose, and the car spun around. And then we hit the embankment and knocked the car into the air, which continued spinning like a discus, like three feet in the air – bam – landed going the original direction – it was like in a movie – and blew out the suspension and I drove to the side of the road. I was like, holy cow. That was crazy. After that, I took driving lessons on the McLaren because it’s a difficult car to drive.",
   "source": "https://elon-musk-interviews.com/2021/03/15/interview-with-elon-musk-on-chinese-television-2015-english/"
  },
  {
@@ -837,6 +782,11 @@
  {
   "question": "Is it a placeholder?",
   "answer": "First of all, my partner is the one that actually mostly came up with the name.",
+  "source": "https://elon-musk-interviews.com/2021/04/10/the-joe-rogan-experience-1470-elon-musk-the-full-interview/"
+ },
+ {
+  "question": "Is the process figuring out how much or how little has to be, how much these areas of the brain have to be juiced up?",
+  "answer": "Yeah. I mean, there’s still a lot of work to do. When I say we’ve got a shot at probably putting in a person within a year, that’s exactly what I mean. I think we have a chance of putting it into one and having them be healthy and restoring some functionality that they’ve lost.",
   "source": "https://elon-musk-interviews.com/2021/04/10/the-joe-rogan-experience-1470-elon-musk-the-full-interview/"
  },
  {
@@ -970,11 +920,6 @@
   "source": "https://elon-musk-interviews.com/2021/04/10/the-joe-rogan-experience-1470-elon-musk-the-full-interview/"
  },
  {
-  "question": "What kind of devices?",
-  "answer": "Well, like deep brain stimulation provided for Parkinson’s, it has really changed people’s lives in a big way, which is kind of remarkable because it kind of like zaps your brain. It’s like kicking the TV type of thing. You think like, man, kicking the TV shouldn’t work.",
-  "source": "https://elon-musk-interviews.com/2021/04/10/the-joe-rogan-experience-1470-elon-musk-the-full-interview/"
- },
- {
   "question": "What will take place?",
   "answer": "Well, for version one of the device, it would be basically implanted in your skull. It would be flush with your skull, so you basically take out a chunk of skull, put the Neuralink device in there. You’d insert the electrode threads very carefully into the brain, and then you stitch it up, and you wouldn’t even know that somebody has it. It can interface basically anywhere in your brain. It could be something that helps cure, say, eyesight, like returns your eyesight even if you’ve lost your optic nerve type of thing.",
   "source": "https://elon-musk-interviews.com/2021/04/10/the-joe-rogan-experience-1470-elon-musk-the-full-interview/"
@@ -1010,18 +955,13 @@
   "source": "https://elon-musk-interviews.com/2021/04/10/the-joe-rogan-experience-1470-elon-musk-the-full-interview/"
  },
  {
-  "question": "(reads aloud a question from saytechnologies.com) How have the technology advancements and increased vertical integration of battery manufacturing influenced your ability to improve the environmental and social impact of the supply chain?",
-  "answer": "We sort of have said that already. (to the person who’s in charge of the screen) Do we have some ability to scroll through this? Just scroll away.",
-  "source": "https://elon-musk-interviews.com/2021/04/19/2020-annual-shareholder-meeting-and-battery-day-iv-questions-and-answers/"
- },
- {
-  "question": "(repeating the speaker in the audience) How do we find the engineers to do everything we’re saying?",
-  "answer": "How do we find the engineers to do all these things? Well, I guess we recruit a lot of engineers from all parts of the world. I think Tesla has a good reputation for doing exciting engineering, and that tends to attract a lot of the top engineers in the world because they know that their efforts at Tesla will really serve the greater good, and we’re super hardcore about engineering. Tesla is first and foremost an engineering company; it’s like hardcore engineering is what we do. The sheer amount of hardcore engineering done at Tesla is insane. And if you look at say, there’s various surveys done of engineering schools, where do you want to go, what’s your top choices? And actually, the top two choices last few years have been Tesla and SpaceX. So sometimes it’s Tesla first and sometimes SpaceX first, but those are the two top ones.",
-  "source": "https://elon-musk-interviews.com/2021/04/19/2020-annual-shareholder-meeting-and-battery-day-iv-questions-and-answers/"
- },
- {
   "question": "Hello, a longtime fan, Elon, great guy. Just a question, how does the ICE industry look like in the future?",
   "answer": "Well, I don’t think there will be at ICE industry longterm. Well, I guess there might be like a few things that it’s a like curious thing. There’s still like some steam engines made somewhere, but they’re just basically sort of quirky collector’s items. I mean, that will be the future of the internal combustion engine car.",
+  "source": "https://elon-musk-interviews.com/2021/04/19/2020-annual-shareholder-meeting-and-battery-day-iv-questions-and-answers/"
+ },
+ {
+  "question": "How do we find the engineers to do everything we’re saying?",
+  "answer": "How do we find the engineers to do all these things? Well, I guess we recruit a lot of engineers from all parts of the world. I think Tesla has a good reputation for doing exciting engineering, and that tends to attract a lot of the top engineers in the world because they know that their efforts at Tesla will really serve the greater good, and we’re super hardcore about engineering. Tesla is first and foremost an engineering company; it’s like hardcore engineering is what we do. The sheer amount of hardcore engineering done at Tesla is insane. And if you look at say, there’s various surveys done of engineering schools, where do you want to go, what’s your top choices? And actually, the top two choices last few years have been Tesla and SpaceX. So sometimes it’s Tesla first and sometimes SpaceX first, but those are the two top ones.",
   "source": "https://elon-musk-interviews.com/2021/04/19/2020-annual-shareholder-meeting-and-battery-day-iv-questions-and-answers/"
  },
  {
@@ -1070,13 +1010,13 @@
   "source": "https://elon-musk-interviews.com/2021/04/21/the-joe-rogan-experience-1169-elon-musk-the-full-interview/"
  },
  {
-  "question": "How many of those can you put in there?",
-  "answer": "Nice thing about tunnels is you can go 3D. So, you can go many levels.",
+  "question": "How many did you make?",
+  "answer": "It’s dangerous. It’s wrong. Don’t buy it. And, still, people bought it. I just couldn’t stop them.",
   "source": "https://elon-musk-interviews.com/2021/04/21/the-joe-rogan-experience-1169-elon-musk-the-full-interview/"
  },
  {
-  "question": "How much can you talk about that right now?",
-  "answer": "I don’t want to jump the gun on that. Joe Rogan: But what’s like the ultimate… – What’s the idea behind it, like, what are you trying to accomplish with it? Like, what would you like best case scenario?",
+  "question": "How many of those can you put in there?",
+  "answer": "Nice thing about tunnels is you can go 3D. So, you can go many levels.",
   "source": "https://elon-musk-interviews.com/2021/04/21/the-joe-rogan-experience-1169-elon-musk-the-full-interview/"
  },
  {
@@ -1107,11 +1047,6 @@
  {
   "question": "Is the person who’s in control of it allowed to program how fast it goes?",
   "answer": "Yes. You can program it to be more or less, like more conservative or like more aggressive driver. And you can say what speed you want it to — What speed is okay.",
-  "source": "https://elon-musk-interviews.com/2021/04/21/the-joe-rogan-experience-1169-elon-musk-the-full-interview/"
- },
- {
-  "question": "It could. Do you entertain that?",
-  "answer": "Well, the argument for the simulation, I think, is quite strong because if you assume any improvements at all over time, any improvement, 1%, 0.1%, just extend the time frame, make it a thousand years, a million years. The universe is 13.8 billion years old. Civilization, if you count it, if you’re very generous, civilization is maybe 7000 or 8000 years old if you count it from the first writing. This is nothing. This is nothing. So, if you assume any rate of improvement at all, then games will be indistinguishable from reality, or civilization will end. One of those two things will occur. Therefore, we are most likely in a simulation. Because we exist.",
   "source": "https://elon-musk-interviews.com/2021/04/21/the-joe-rogan-experience-1169-elon-musk-the-full-interview/"
  },
  {
@@ -1147,11 +1082,6 @@
  {
   "question": "Versus some sort of Ray Kurzweil scenario where they download themselves into a computer?",
   "answer": "You will be essentially snapshotted into a computer at any time. If your biological self dies, you could probably just upload into a new unit literally.",
-  "source": "https://elon-musk-interviews.com/2021/04/21/the-joe-rogan-experience-1169-elon-musk-the-full-interview/"
- },
- {
-  "question": "Was there any specific thing or was it just inevitability of our future?",
-  "answer": "I try to convince people to slow down A.I., to regulate A.I. This was futile. I tried it for years. Nobody listened.",
   "source": "https://elon-musk-interviews.com/2021/04/21/the-joe-rogan-experience-1169-elon-musk-the-full-interview/"
  },
  {
@@ -1335,8 +1265,8 @@
   "source": "https://elon-musk-interviews.com/2021/10/07/codecon-2021-english/"
  },
  {
-  "question": "This is further than that?",
-  "answer": "Yeah, it’s further than that. Well, I suppose cryptocurrency is fundamentally aimed at reducing the power of a centralized government. They don’t like that. That’s my guess.",
+  "question": "So, getting to Mars will be affordable someday?",
+  "answer": "Yes, absolutely. It has to be. In order for Mars to be a self-sustaining civilization, it has to be affordable. Enough people need to go, you know.",
   "source": "https://elon-musk-interviews.com/2021/10/07/codecon-2021-english/"
  },
  {
@@ -1355,8 +1285,23 @@
   "source": "https://elon-musk-interviews.com/2021/10/07/codecon-2021-english/"
  },
  {
+  "question": "What’s the cost differential between that and what you’re aiming for?",
+  "answer": "Basically, Falcon 9 is effectively about half to a third of the cost of alternatives because of the reuse of the boost stage. With Starship, we should be able to get to the point where it’s maybe 1% the cost of an expandable system.",
+  "source": "https://elon-musk-interviews.com/2021/10/07/codecon-2021-english/"
+ },
+ {
   "question": "When is this happening?",
   "answer": "100-fold better, you know, it’s really profound. Essentially with Starship, it is possible to make the economics close for creating a self-sustaining city on Mars and a base on the Moon for those who want to go there. And so it is really very, very profound development. And that’s what I’m spending most of my time on is driving the development of Starship.",
+  "source": "https://elon-musk-interviews.com/2021/10/07/codecon-2021-english/"
+ },
+ {
+  "question": "You recently proved it landed, correct?",
+  "answer": "We’ve been landing for quite a while now. In fact, a number of our boosters are on their 10th reflight. So we’ve shown that reusing the boost stage can be done and that it is economically sensible to do so.",
+  "source": "https://elon-musk-interviews.com/2021/10/07/codecon-2021-english/"
+ },
+ {
+  "question": "tourism, you know, like, is this for science and for saving humanity, presumably?",
+  "answer": "I think that there’s an element of tourism to it, but I think there’s also, you know…. the technology is expensive at first. You can’t just… when you try to develop brand new technology, it doesn’t instantly become cheap and affordable. Think of like cell phones. The early cell phones were really expensive at sucked, frankly. Like in Wall Street 1 where, you know, he’s walking down the beach with a shoe box size cell phone … and so just like really expensive, and the tech was not great. But if some number of people didn’t pay for the expensive cell phones, there would not be the inexpensive cell phones that everyone can afford.",
   "source": "https://elon-musk-interviews.com/2021/10/07/codecon-2021-english/"
  },
  {
@@ -1395,11 +1340,6 @@
   "source": "https://elon-musk-interviews.com/2021/11/04/codecon-2021-ii-english/"
  },
  {
-  "question": "I’m sorry. Are you surprised by how much it’s gone up?",
-  "answer": "I mean, I have literally gone on record and said, I think our stock price is too high, in my opinion – and this did nothing to stop the rise in the stock price. So what am I supposed to do, you know, I’m not the one making it to go up. But I think it’s important to (…) my actual tax rate is 53%. They’re trying to make it sound like, basically, there was a big increase in the value of the Tesla stock, and then they added up… – They’re just very selectively poked at the numbers to make it sound like I was paying very low taxes. But in fact, my taxes are very high. They’re like, over half.",
-  "source": "https://elon-musk-interviews.com/2021/11/04/codecon-2021-ii-english/"
- },
- {
   "question": "I’ve interviewed a lot of …. uh, I guess they’re biologists, they’re worried about essentially… they said you have to be under the earth, a couple 100 feet?",
   "answer": "No, no, no. Definitely not a couple hundred. You know, first of all, half the time, you’re shielded by Mars itself. Half the radiation is just the planet shielding you. And then you want maybe have like, I don’t know, three feet of dirt ish on the roof or just a kind of a thick roof. They’ll be fine.",
   "source": "https://elon-musk-interviews.com/2021/11/04/codecon-2021-ii-english/"
@@ -1422,6 +1362,11 @@
  {
   "question": "So more children?",
   "answer": "So I mean, you know, no babies, no humanity. They got to come from somewhere.",
+  "source": "https://elon-musk-interviews.com/2021/11/04/codecon-2021-ii-english/"
+ },
+ {
+  "question": "So you’re not worried about becoming shorter and stupider by moving to Mars?",
+  "answer": "No, I think we might become taller, actually, on Mars. A little bit taller because the gravity is roughly 40% of ours.",
   "source": "https://elon-musk-interviews.com/2021/11/04/codecon-2021-ii-english/"
  },
  {
@@ -1455,6 +1400,11 @@
   "source": "https://elon-musk-interviews.com/2021/11/04/codecon-2021-ii-english/"
  },
  {
+  "question": "I can just… okay, there we go. First off, I mean, thanks to all the presenters. That was just super cool to see everything. I’m just curious at a high level, and this is kind of a question for really anyone who wants to take it. To what extent are you interested in publishing or open-sourcing anything that you do for the future?",
+  "answer": "Well, I mean, it is fundamentally extremely expensive to create the system. So somehow it has to be paid for. I’m not sure how to pay for it if it’s fully open-sourced unless people want to work for free. But I should say that if other car companies want to license it and use it in their cars, that would be cool. This is not intended to be just limited to Tesla cars.",
+  "source": "https://elon-musk-interviews.com/2021/11/19/tesla-ai-day-the-tesla-bot/"
+ },
+ {
   "question": "I’m assuming like the ground up is not a very viable solution. So, how does that transfer to different countries?",
   "answer": "Well, we actually do train using data from probably like 50 different countries. But we have to pick… As we’re trying to advance full self-driving, we need to pick one country. And since we’re located here, we pick the US. And there were a lot of questions like why not even Canada? Well, because the roads are a little different in Canada, different enough. And so, when trying to solve a hard problem, you want to say, like, okay, let’s not add additional complexity right now. Let’s just solve it for the US. And then we will extrapolate to the rest of the world. But we do use video from all around the world.",
   "source": "https://elon-musk-interviews.com/2021/11/19/tesla-ai-day-the-tesla-bot/"
@@ -1476,17 +1426,12 @@
  },
  {
   "question": "Has it helped with managing your teams?",
-  "answer": "I mean, I think I’m funny. I find my jokes funny. (laughs) I don’t know. I guess, yeah… I do crack a lot of jokes. They don’t all land. But I am aspirationally funny. I mean, we try to have a good sense of humor at the office, too.",
+  "answer": "I mean, I think I’m funny. I find my jokes funny. I don’t know. I guess, yeah… I do crack a lot of jokes. They don’t all land. But I am aspirationally funny. I mean, we try to have a good sense of humor at the office, too.",
   "source": "https://elon-musk-interviews.com/2021/12/17/wall-street-journal-interview-2021-english/"
  },
  {
   "question": "Have you thought about your title and your position there right now?",
   "answer": "I mean, it’s interesting that these titles… you know that there’s actually only three titles that actually mean anything for a corporation. It’s President, Secretary, and Treasurer, and technically they could be the same person. And all these other titles are just basically made up. So CEO is a made-up title, CFO is a made-up title, General Counsel is a made-up title; they don’t mean anything.",
-  "source": "https://elon-musk-interviews.com/2021/12/17/wall-street-journal-interview-2021-english/"
- },
- {
-  "question": "How do you tax billionaires?",
-  "answer": "I mean, first of all, I pay a lot of tax. I mean, my marginal tax rate is like 53%. So that’s not trivial. And then obviously, there’s like, you know, asset base taxes, the sales tax and everything else. There’s also the estate tax. In generally, I think the estate tax is a good tax. Like, if you think of assets beyond a certain level that are far beyond, let’s say, somebody’s ability to consume, then, at a certain point, really what you’re doing is capital allocation. It’s not money for personal expenditures; what you’re doing is capital allocation. And it does not make sense to take the job of capital allocation away from people who have demonstrated great skill in capital allocation and give it to an entity that has demonstrated very poor skill in capital allocation, which is the government. I mean, you could think of the government, essentially, as a corporation in the limit. The government is simply the biggest corporation with a monopoly on violence. And where you have no recourse. So, how much money (…) entity?",
   "source": "https://elon-musk-interviews.com/2021/12/17/wall-street-journal-interview-2021-english/"
  },
  {
@@ -1510,6 +1455,16 @@
   "source": "https://elon-musk-interviews.com/2021/12/17/wall-street-journal-interview-2021-english/"
  },
  {
+  "question": "Well, I thought you might say psychedelics were your way of not aging. But I would like to just got… if there’s anyone’s got one or two questions for this guy?",
+  "answer": "I don’t think dropping acid makes you age less. I think it actually makes you age more, not less.",
+  "source": "https://elon-musk-interviews.com/2021/12/17/wall-street-journal-interview-2021-english/"
+ },
+ {
+  "question": "Well, Mitch McConnell said something similar. That wasn’t not as extreme as you. But just… okay, let’s say his follow-up question is: “Okay, Elon, you don’t think we need to spend anything on the infrastructure?” If he says to you: “What is the biggest improvement we can make to the US infrastructure?” What do you say?",
+  "answer": "I think we generally could have better airports, better highways. And, you know, especially in cities that are congested, we’ve got to do something to deal with the extreme traffic, which I think is some combination of double deckering freeways and building tunnels. But if we don’t do something, we will be stuck in traffic forever. And as autonomous vehicles come to the fore, and it’s easier to drive without going through the pain of having to drive yourself – which is absolutely coming and will be one of the biggest transformations ever in human civilization – there will be more cars on the road, and the traffic will get much worse. And so we really need to do some combination of tunnels and/or like a double deckering freeways. I’m not a big believer in flying cars. They’re basically helicopters with wheels. And people don’t want the skies to be swarming with helicopters. So it’s tunnels and double deckering freeways. We don’t have a traffic problem in suburbs; we have a traffic problem on freeways because they’re just too small and did not anticipate the size of the urban environments that we currently experience. So yeah, but I don’t see a strong effort in this direction.",
+  "source": "https://elon-musk-interviews.com/2021/12/17/wall-street-journal-interview-2021-english/"
+ },
+ {
   "question": "What are your needs?” What do you answer him?",
   "answer": "Um, well, if I have to be totally frank, I don’t know, if we… at least no one at Tesla has actually brought up whether they care about this bill or not. I think if this bill happened or didn’t happen, I don’t know… we don’t think about it at all, really.",
   "source": "https://elon-musk-interviews.com/2021/12/17/wall-street-journal-interview-2021-english/"
@@ -1528,6 +1483,11 @@
   "question": "Switching to risk in the context of Tesla and autopilot, auto driving. I mean, one of our competitors had a big piece on that this weekend and that it’s not all the way thought through… you know, back to risk – how do you think about… obviously that’s not zero risk either. You’re paving the way in that area?",
   "answer": "Autonomy just is an incredibly important innovation because people spend many hours a week – ultimately, you know, many months of their lives probably in cars and stuck in traffic. And then there’s a lot of people dying in auto accidents. So, worldwide there is about a million deaths per year, the vast majority which are due to driver error. So, if we had autonomy, that would potentially save on the order of a million lives per year. And there’s about ten million serious accidents where there is a permanent injury per year. So, it’s one of the things where… you’re not going to get rewarded necessarily for lives that you saved, but you will definitely be blamed for lives that you don’t save. Somebody said to me at the beginning to pursue autonomy… he said that even if you saved 90% of lives, the 10% you don’t save are going to sue you.",
   "source": "https://elon-musk-interviews.com/2021/12/18/times-2021-person-of-the-year/"
+ },
+ {
+  "question": "Both in number of things you manufacture, something like that, and then in time?",
+  "answer": "Yeah, let’s say, take an example of manufacturing, which I think is just a very underrated problem. And like I said, it’s much harder to take an advanced technology part and bring it into volume manufacturing than it is to design it in the first place. More is magnitude. Let’s say you’re trying to figure out, why is this part or product expensive? Is it because of something fundamentally foolish that we’re doing? Or is it because our volume is too low? And so then you say, okay, well, what if our volume was a million units a year? Is it still expensive? That’s what I mean with thinking about things in the limit. If it’s still expensive at a million units a year, then volume is not the reason why your thing is expensive. There’s something fundamental about the design.",
+  "source": "https://elon-musk-interviews.com/2022/01/18/lex-fridman-ai-podcast-iii-part-1/"
  },
  {
   "question": "First, when the launch was a success and when they returned back home, or back to Earth?",
@@ -1575,6 +1535,31 @@
   "source": "https://elon-musk-interviews.com/2022/01/23/lex-fridman-podcast-iii-part-2/"
  },
  {
+  "question": "What do you think is the most difficult aspect of building a civilization on Mars, terraforming Mars, like from an engineering perspective, from a financial perspective, human perspective, to get a large number of folks there who will never return back to Earth?",
+  "answer": "No, they could certainly return. Some will return back to Earth.",
+  "source": "https://elon-musk-interviews.com/2022/01/23/lex-fridman-podcast-iii-part-2/"
+ },
+ {
+  "question": "Yeah, that’s incredible. So you’re saying by far the biggest bang for the buck is to make it fully reusable versus, like, some kind of brilliant breakthrough in theoretical physics?",
+  "answer": "No, there’s no brilliant… there’s no… just gonna make the rocket reusable. This is an extremely difficult engineering problem. But no new physics is required.",
+  "source": "https://elon-musk-interviews.com/2022/01/23/lex-fridman-podcast-iii-part-2/"
+ },
+ {
+  "question": "So if you look… FSD 10.6 just came out recently, 10.7 is on the way, maybe 11 is on the way somewhere in the future?",
+  "answer": "Yeah. We were hoping to get 11 out this year, but it’s… 11 actually has a whole bunch of fundamental rewrites on the neural net architecture and some fundamental improvements in creating vector space.",
+  "source": "https://elon-musk-interviews.com/2022/01/29/lex-fridman-ai-podcast-iii-part-3/"
+ },
+ {
+  "question": "So you have to interpolate somehow to deal with the effects of jitter so that you can make robust control decisions. The jitter is in the sensor information, or the jitter can occur at any stage in the pipeline?",
+  "answer": "If you have fixed latency, you can anticipate and say, “Okay, we know that our information is, for argument’s sake, 150 milliseconds stale.” For argument’s sake, a 150 milliseconds from photons taking camera to where you can measure a change in the acceleration of the vehicle. Then you can say, “Okay, well, we know it’s 150 milliseconds, so we’re gonna take that into account and compensate for that latency. However, if you’ve got then 150 milliseconds of latency plus 100 milliseconds of jitter, which could be anywhere from zero to 100 milliseconds on top, then your latency could be from 150 to 250 milliseconds. Now you got 100 milliseconds that you don’t know what to do with. That’s basically random. So getting rid of jitter is extremely important.",
+  "source": "https://elon-musk-interviews.com/2022/01/29/lex-fridman-ai-podcast-iii-part-3/"
+ },
+ {
+  "question": "What do you think is the hard part of this whole beautiful, complex problem?",
+  "answer": "It’s a lot of freaking software, man, a lot of smart lines of code. For sure, in order to create an accurate vector space… so like, you’re coming from image space, which is like this flow of photons going to the cameras. And then, since you have this massive bitstream in image space, and then you have to effectively compress a massive bitstream corresponding to photons that knocked off an electron in a camera sensor and turn that bitstream into vector space. By vector space, I mean, you’ve got cars and humans and lane lines and curves and traffic lights and that kind of thing. Once you have an accurate vector space, the control problem is similar to that of a video game, like Grand Theft Auto or Cyberpunk. If you have accurate vector space. It’s, the control problem is… I wouldn’t say it’s trivial. It’s not trivial. But it’s not like some insurmountable thing. But having accurate vector space is very difficult.",
+  "source": "https://elon-musk-interviews.com/2022/01/29/lex-fridman-ai-podcast-iii-part-3/"
+ },
+ {
   "question": "When do you think Tesla will solve level 4 FSD?",
   "answer": "I mean, it’s looking quite likely that it will be next year.",
   "source": "https://elon-musk-interviews.com/2022/01/29/lex-fridman-ai-podcast-iii-part-3/"
@@ -1595,6 +1580,16 @@
   "source": "https://elon-musk-interviews.com/2022/02/16/lex-fridmans-ai-podcast-iii-part-4/"
  },
  {
+  "question": "So the design wasn’t the bottleneck?",
+  "answer": "Yeah, the US had kick-ass fuel that was very consistent. If you make a very high-performance aircraft engine, in order to make high performance, you have to… the fuel, the aviation gas, has to be a consistent mixture, and it has to have a high octane. High octane is the most important thing, but also can’t have like impurities and stuff because you’ll foul up the engine. And the German just never had good access to oil. They tried to get it by invading the Caucuses. But that didn’t work too well.",
+  "source": "https://elon-musk-interviews.com/2022/02/16/lex-fridmans-ai-podcast-iii-part-4/"
+ },
+ {
+  "question": "So, interacting, not just replacing labor but also like, I don’t know, being a friend or an assistant?",
+  "answer": "I think the possibilities are endless. Yeah, I mean, it’s obviously, it’s not quite in Tesla’s primary mission direction of accelerating sustainable energy, but it is an extremely useful thing that we can do for the world, which is to make a useful humanoid robot that is capable of interacting with the world and helping in many different ways. So, in factories… I think if you say like, extrapolate to many years in the future, it’s like, I think, work will become optional. There’s a lot of jobs that if people weren’t paid to do it, they wouldn’t do it. It’s not fun necessarily if you’re washing dishes all day – it’s like, even if you really like washing dishes, do you really want to do it for eight hours a day, every day? Probably not. And then there’s dangerous work. Basically, if it’s dangerous, boring, has potential for repetitive stress or injury, that kind of thing, then that’s really where humanoid robots would add the most value initially. So, that’s what we’re aiming for is for the humanoid robots to do jobs that people don’t voluntarily want to do. And then that will have to pair obviously with some kind of universal basic income in the future. So, I think.",
+  "source": "https://elon-musk-interviews.com/2022/02/16/lex-fridmans-ai-podcast-iii-part-4/"
+ },
+ {
   "question": "Yeah. So you were on the podcast with Dan; I just had a chat with him about it. He said, you guys went military and all that kind of stuff?",
   "answer": "Yeah. It was basically… I think it should be titled ‘engineer wars’. Essentially, when there’s a rapid change in the rate of technology, then engineering plays a pivotal role in victory in battle.",
   "source": "https://elon-musk-interviews.com/2022/02/16/lex-fridmans-ai-podcast-iii-part-4/"
@@ -1602,11 +1597,6 @@
  {
   "question": "Best case scenario. In ten years, how many Giga factories?",
   "answer": "Well, best case scenario, um? I suppose 10. I think it’s aggressive but not impossible that we could do 20 million cars in 10 years. So that would be a good number because there’s two billion cars and trucks in the world that are in active use. So 20 million would be then 1% of the global fleet per year. Yeah. All right. Thanks again, guys. Love you!",
-  "source": "https://elon-musk-interviews.com/2022/03/23/giga-berlin-delivery-day/"
- },
- {
-  "question": "What about FSD beta in Europe?",
-  "answer": "FSD beta Europe? Yes, so FSD beta Europe, I think we’re getting to the point where the FSD beta is very good in the US and later this week expanding to Canada. And then I think we’ll be ready to show it to regulators in the EU, I don’t know, maybe in two or three months. But then we’ve got to do quite a lot of work for all the special case situations in Europe. The roads, as you know if you’ve driven around Europe, the roads vary quite a lot by country. I mean (…) the EU, but the road rules and the way the blinds are painted, it’s different. And then you’ve got to recognize all the different languages. It’s quite difficult to do full self-driving in Europe. It’s much more complex than, say, the US or Canada. There’s a lot of little tricky things; the rules are not the same. But I think probably we can start doing beta maybe later this year in Europe, depending on regulatory approval. Things are a little different in the US. In the US, things are legal by default, in Europe, they’re illegal by default. So we have to get approval beforehand, whereas, in the US, you can kind of do it on your own cognizance, more or less.",
   "source": "https://elon-musk-interviews.com/2022/03/23/giga-berlin-delivery-day/"
  },
  {
@@ -1630,11 +1620,6 @@
   "source": "https://elon-musk-interviews.com/2022/04/19/lex-fridman-podcast-iii-part-5/"
  },
  {
-  "question": "United States oscillating between establishing and destroying dictatorships. It’s like a metro… is that a metro?",
-  "answer": "Yeah, metronome. It’s, I don’t know, a 7 out of 10. It’s kind of true.",
-  "source": "https://elon-musk-interviews.com/2022/04/19/lex-fridman-podcast-iii-part-5/"
- },
- {
   "question": "What do you think about nuclear power?",
   "answer": "I’m in favor of nuclear power. In a place that is not subject to extreme natural disasters, I think nuclear power is a great way to generate electricity. I don’t think we should be shutting down nuclear power stations.",
   "source": "https://elon-musk-interviews.com/2022/04/19/lex-fridman-podcast-iii-part-5/"
@@ -1642,11 +1627,6 @@
  {
   "question": "Yeah, but what about Chernobyl?",
   "answer": "Exactly. I think there’s like a lot of fear of radiation and stuff. And it’s, I guess, probably like a lot of people just don’t… they didn’t study engineering or physics. Just the word ‘radiation’ sounds scary. They can’t calibrate what radiation means. But radiation is much less dangerous than you think. For example, Fukushima – when the Fukushima problem happened due to the tsunami… I got people in California asking me if they should worry about radiation from Fukushima. And I’m like, “Definitely not. Not even slightly, not at all. That is crazy.” And just to show that the danger is so much overplayed compared to what it really is, I actually flew to Fukushima. And actually, I donated a solar power system for a water treatment plant. And I made a point of eating locally grown vegetables on TV in Fukushima. Like, I’m still alive, okay.",
-  "source": "https://elon-musk-interviews.com/2022/04/19/lex-fridman-podcast-iii-part-5/"
- },
- {
-  "question": "You got a new haircut. Is that… how does this affect your leadership?",
-  "answer": "I don’t know. Hopefully not. It doesn’t…(…) There is no one competing with Brezhnev. Those are like epic eyebrows. (Elon & Lex laughing)",
   "source": "https://elon-musk-interviews.com/2022/04/19/lex-fridman-podcast-iii-part-5/"
  },
  {
@@ -1665,8 +1645,23 @@
   "source": "https://elon-musk-interviews.com/2022/06/23/ted-interview-2022-at-giga-texas-part-1/"
  },
  {
+  "question": "Help me on the economics of this. So, what do you picture the cost of one of these being?",
+  "answer": "Well, I think the cost is actually not going to be crazy high. Like less than a car. Initially, things will be expensive because it’ll be new technology at low production volume. The complexity and cost of a car is greater than that of a humanoid robot. So I would expect that it’s going to be less than a car, or at least equivalent to a cheap car.",
+  "source": "https://elon-musk-interviews.com/2022/06/23/ted-interview-2022-at-giga-texas-part-1/"
+ },
+ {
   "question": "How far are you from putting these into humans?",
   "answer": "Well, we have put in our FDA application to aspirationally do the first human implant this year.",
+  "source": "https://elon-musk-interviews.com/2022/06/23/ted-interview-2022-at-giga-texas-part-1/"
+ },
+ {
+  "question": "It could obviously recognize everyone in the home, could play catch with your kids?",
+  "answer": "Yes. I mean, obviously, we need to be careful, it just doesn’t become a dystopian situation. I think one of the things that’s going to be important is to have a localized ROM chip on the robot that cannot be updated over the air. Where if you, for example, were to say, “Stop, stop, stop,”… if anyone said that, then the robot would stop, you know, type of thing. And that’s not updatable remotely. I think it’s gonna be important to have safety features like that.",
+  "source": "https://elon-musk-interviews.com/2022/06/23/ted-interview-2022-at-giga-texas-part-1/"
+ },
+ {
+  "question": "Let’s say 2050 we have this amazing, you know, 100% sustainable electric grid made up of some mixture of the sustainable energy sources you talked about. That same grid probably is offering the world really low-cost energy, isn’t it, compared with now. And I’m curious about, like, are people entitled to get a little bit excited about the possibilities of that world?",
+  "answer": "People should be optimistic about the future. Humanity will solve sustainable energy. It will happen if we are, you know, continue to push hard. The future is bright and good from an energy standpoint. And then, it will be possible to also use that energy to do carbon sequestration. It takes a lot of energy to pull carbon out of the atmosphere, just because in putting it in the atmosphere, it releases energy. So now, you know, obviously, in order to pull it out, you need to use a lot of energy. But if you’ve got a lot of sustainable energy from wind and solar, you can actually sequester carbon. You can reverse the CO2 parts per million of the atmosphere and oceans. And also, you can really have as much freshwater as you want. Earth is mostly water. We should call Earth water. It’s 70% water by surface area. Now, most of that is seawater, but it’s like, we just happened to be on the bit that’s land.",
   "source": "https://elon-musk-interviews.com/2022/06/23/ted-interview-2022-at-giga-texas-part-1/"
  },
  {
@@ -1700,6 +1695,16 @@
   "source": "https://elon-musk-interviews.com/2022/10/01/ted-interview-2022-part-2/"
  },
  {
+  "question": "Before it can do any of that, it’s got to demonstrate it can get into orbit around Earth. What’s your latest advice on the timeline for that?",
+  "answer": "It’s looking promising for us to have an orbital launch attempt in a few months. So we’re actually integrating the… we’ll be integrating the engines into the booster for the first orbital flight starting in about a week or two. And the launch complex itself is ready to go. So assuming we get regulatory approval, I think we could have an overall launch attempt within a few months.",
+  "source": "https://elon-musk-interviews.com/2022/10/01/ted-interview-2022-part-2/"
+ },
+ {
+  "question": "But the last I saw on your timeline, you’ve slightly put back the expected date to put the first human on Mars till 2029, I want to say?",
+  "answer": "Yeah, I mean, so let’s see. I mean, we have built a production system for Starship. So, we are making a lot of ships and boosters.",
+  "source": "https://elon-musk-interviews.com/2022/10/01/ted-interview-2022-part-2/"
+ },
+ {
   "question": "How many are you planning to make actually?",
   "answer": "We’re currently expecting to make a booster and a ship roughly every… well, initially, roughly every couple of months, and hopefully by the end of this year, one every month. So it’s giant rockets, and a lot of them. Just talking in terms of rough orders of magnitude, in order to create a self-sustaining city on Mars, I think you will need something on the order of a thousand ships. And we just need a Helen of Sparta, I guess, on Mars.",
   "source": "https://elon-musk-interviews.com/2022/10/01/ted-interview-2022-part-2/"
@@ -1720,14 +1725,34 @@
   "source": "https://elon-musk-interviews.com/2022/10/01/ted-interview-2022-part-2/"
  },
  {
+  "question": "Surely there is a growing argument that you should actually put all these things together into one company and just have a company devoted to creating a future that’s exciting and let a thousand flowers bloom. Have you been thinking about that?",
+  "answer": "I mean, it is tricky because Tesla is a publicly traded company, and the investor base of Tesla and SpaceX, and certainly Boring Company and Neuralink, are quite different. Boring Company and Neuralink are tiny companies. Tesla got 110,000 people, SpaceX, I think, is about 12,000 people, Boring Company and Neuralink are both under 200 people. So they’re little, tiny companies, but they probably get bigger in the future. They will get bigger in the future. It’s not that easy to sort of combine these things.",
+  "source": "https://elon-musk-interviews.com/2022/10/01/ted-interview-2022-part-2/"
+ },
+ {
   "question": "There’s a whole generation coming through who seem really sad about the future. What would you say to them?",
   "answer": "Well, I think if you want the future to be good, you must make it so. Take action to make it good. And it will be.",
+  "source": "https://elon-musk-interviews.com/2022/10/01/ted-interview-2022-part-2/"
+ },
+ {
+  "question": "Well, but let’s ask a different question which is, how much more powerful a telescope could someone design based on using Starship, for example?",
+  "answer": "Roughly, I would say, it’s probably an order of magnitude more resolution if you’ve got 100 tons and 1,000 cubic meters volume, which is roughly what we have.",
+  "source": "https://elon-musk-interviews.com/2022/10/01/ted-interview-2022-part-2/"
+ },
+ {
+  "question": "What drives you on a day-to-day basis to do what you do?",
+  "answer": "I guess, like, I really want to make sure that there is a good future for humanity and that we’re on a path to understanding the nature of the universe, the meaning of life, why are we here, how did we get here? And in order to understand the nature of the universe and all these fundamental questions, we must expand the scope and scale of consciousness. Certainly, it must not diminish or go out, or we certainly wouldn’t understand this. I would say I’ve been motivated by curiosity more than anything, and just a desire to think about the future and not be sad, you know.",
   "source": "https://elon-musk-interviews.com/2022/10/01/ted-interview-2022-part-2/"
  },
  {
   "question": "Where we could go, for example, to other places in the solar system to explore… perhaps NASA wants to use the rocket for that reason?",
   "answer": "Yeah. NASA is planning to use a Starship to return to the Moon, to return people to the Moon. And so we’re very honored that NASA has chosen us to do this. But I’m saying it’s a general solution to getting anywhere in the greater solar system. It’s not suitable for going to another star system, but it is a general solution for transport anywhere in the solar system.",
   "source": "https://elon-musk-interviews.com/2022/10/01/ted-interview-2022-part-2/"
+ },
+ {
+  "question": "All right, we’ll send you the bill. Speaking of being equal, the other question that we keep getting is, do the same rules apply to you, Elon, that apply to everyone else on the platform?",
+  "answer": "Yeah, absolutely. But I think we also are going to be trying to be more forgiving, you know, provided someone is not actively engaged in in fraud. If somebody missteps, then I think we should maybe give them a temporary suspension, but then allow them back on the platform. But if they keep doing it deliberately, then of course, they should be permanently suspended. I think forgiveness is just a very important principle. And so long as an account takes corrective action and does not do bad things repeatedly, they shouldn’t be suspended permanently. But if they do bad things repeatedly and deliberately, then they should be suspended permanently.",
+  "source": "https://elon-musk-interviews.com/2022/11/11/advertising-and-the-future/"
  },
  {
   "question": "And how you think about banning folks?",
@@ -1792,6 +1817,11 @@
  {
   "question": "How would we sell a car that’s so cheap?",
   "answer": "Well, I think the full explanation, or at least an accurate explanation, would take a long time. Because the first approximation, a car is made of 10,000 unique parts and process steps. Tesla is, at this point, probably the best at manufacturing in the auto industry, which I think nobody was expecting.",
+  "source": "https://elon-musk-interviews.com/2023/01/13/ron-baron/"
+ },
+ {
+  "question": "That’s sort of my first question. So you’re 51?",
+  "answer": "Yeah. I think I’m safely not a spring chicken anymore. Help me – a late summer chicken, perhaps?",
   "source": "https://elon-musk-interviews.com/2023/01/13/ron-baron/"
  },
  {
