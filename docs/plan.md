@@ -138,3 +138,7 @@ Observations from the first real Kaggle run, kept because the report has to expl
   generates ~10 tokens/s on 6 threads and ~8 tok/s on 12, with answers of 20–40 tokens after the
   penalty, so a request is a few seconds. A Codespace with 2 vCPUs will do better than that relative
   to a 4 GB laptop GPU, but the UI should still expect single-digit tokens per second.
+- **A few questions point at whatever was on screen.** 2 of the 55 test questions ("*refers to the
+  sequence shown before*") have no subject in the text, so no model can answer them. The evaluation
+  picks the first 25 questions that stand alone; the rest stay in the training data. `check_dataset.py`
+  now warns about them.

@@ -36,6 +36,12 @@ INTERVIEWER_MARKERS = (
 )
 
 BROKEN = re.compile(r"\[(music|laughter|applause|inaudible|silence)[^\]]*\]", re.I)
+# A question that hangs off whatever was on screen ("(refers to the sequence shown
+# before) ...", "This is from ...") carries no subject in the text. Fine to train
+# on in small amounts; unusable for evaluation, where it just adds noise.
+META_QUESTION = re.compile(
+    r"^\s*\(|^\s*(this|these|those)\s+is\b|\b(refers? to|shown|seen on|on screen)\b", re.I
+)
 
 
 def check_pair(index: int, pair: dict, errors: list[str], warnings: list[str]) -> None:
@@ -73,6 +79,8 @@ def check_pair(index: int, pair: dict, errors: list[str], warnings: list[str]) -
         warnings.append(f"{where}: answer ends with a question mark, check for leaked interviewer text")
     if BROKEN.search(question) or BROKEN.search(answer):
         warnings.append(f"{where}: contains a [music]/[laughter] style marker")
+    if META_QUESTION.search(question):
+        warnings.append(f"{where}: question points at whatever was on screen; unusable as an evaluation question")
 
 
 def check_duplicates(pairs: list[dict], errors: list[str]) -> None:
