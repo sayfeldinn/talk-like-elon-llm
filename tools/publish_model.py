@@ -41,7 +41,7 @@ def metric_block(results: dict | None) -> str:
     ]
     for key, label in (
         ("base", "base (Llama 3.2 3B Instruct)"),
-        ("finetuned", "fine-tuned (16-bit)"),
+        ("finetuned", "fine-tuned (4-bit base + LoRA)"),
         ("quantized", "fine-tuned, Q4_K_M"),
     ):
         entry = results.get(key)
@@ -74,7 +74,10 @@ def metric_block(results: dict | None) -> str:
         ("Learning rate", training.get("learning_rate")),
         ("Steps", training.get("max_steps")),
         ("GPU", training.get("gpu")),
-        ("Training time", f"{training['train_minutes']} min" if "train_minutes" in training else None),
+        (
+            "Training time",
+            f"{training['train_minutes']:.1f} min" if "train_minutes" in training else None,
+        ),
         ("Final loss", training.get("train_loss")),
     ]
     details = "\n".join(
