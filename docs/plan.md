@@ -14,21 +14,40 @@ You have 6 days, so the plan is built around the critical path: **dataset → fi
 
 ## Repository workflow
 
-`main` is always a working, presentable state. Nothing lands on it without a pull request.
+Two long-lived branches:
+
+| Branch | Role |
+| --- | --- |
+| `develop` | **integration branch.** All work lands here. |
+| `main` | **release branch.** Updated only by a pull request from `develop` at release points. |
 
 - One branch per unit of work, named `type/short-scope`, where `type` is one of `feat`, `fix`,
   `docs`, `chore`, `data`, `eval`.
   Examples: `feat/api-service`, `data/elon-qa-v1`, `eval/quantization-comparison`,
   `docs/report-section-6`.
-- Branch off `main` and keep it short-lived. Rebase or merge `main` in before opening the PR.
+- **Branch off `develop`** and keep it short-lived. Rebase or merge `develop` in before opening the
+  PR.
+- **Open the PR against `develop`.** Never push to `main` directly, and never open a feature PR
+  against it; a `develop`-based branch that targets `main` bypasses review of everything else in
+  flight.
 - Open the PR with a description that says **what changed, why, and how it was checked**. Add the
   issue it closes (`Closes #12`) when there is one.
-- Squash-merge, so `main` keeps one commit per change.
+- Squash-merge, so `develop` keeps one commit per change.
 - Commits follow Conventional Commits: `feat: add /chat endpoint`, `fix: reject blank question`,
   `data: first 120 pairs`, `docs: plan`.
 - Never commit a model file, a virtual environment or `__pycache__`. The GGUF lives on Hugging Face.
-- `data/elon_qa.json` and `notebook.ipynb` change through PRs like everything else. Only the last
-  commit before the deadline is graded, so `main` must always be submit-ready.
+- `data/elon_qa.json` and `notebook.ipynb` change through PRs like everything else.
+
+### Releasing to `main`
+
+`main` moves only by a **release pull request from `develop`**, opened when the team declares a
+freeze — the last one before the deadline, and again any time a graded, presentable state must exist.
+The release PR is the one place where the full diff since the last release is visible in a single
+page. After it merges, `develop` is fast-forwarded to `main` so the two are identical until work
+resumes on `develop`.
+
+Only the last commit before the deadline is graded, so a release PR must be merged **before** the
+freeze, not after.
 
 ## Timeline
 
