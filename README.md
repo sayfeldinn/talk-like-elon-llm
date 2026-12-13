@@ -30,9 +30,15 @@ GGUF, publish it on Hugging Face, and serve it through a FastAPI app in GitHub C
 ├── ui/                     # web interface (run note at the top of the folder)
 ├── .devcontainer/
 │   └── devcontainer.json
+├── eval/
+│   ├── results.json        # every metric the report cites, written by the notebook
+│   ├── loss_curve.png      # training loss
+│   └── blind_rating.csv    # the team's blind scores of base vs fine-tuned answers
+├── tools/                  # dataset builder, data checker, GGUF publisher, API smoke test
 └── docs/
     ├── plan.md             # project plan, timeline and split of work
-    └── contract.md         # frozen API contract and dataset schema
+    ├── contract.md         # frozen API contract and dataset schema
+    └── report/             # report sections owned by the model side
 ```
 
 ## Quick start
@@ -53,7 +59,7 @@ curl -X POST localhost:8000/chat \
 
 ## Links
 
-- Hugging Face model: `<hf_username>/<repo_name>` — to be published
+- Hugging Face model: [sayfeldinn/talk-like-elon-llama-3.2-3b-gguf](https://huggingface.co/sayfeldinn/talk-like-elon-llama-3.2-3b-gguf) — Q4_K_M, 2.0 GB, public
 - Open in Codespaces: the port 8000 URL is published per session (see `report.pdf`, Section 6)
 
 ## License
