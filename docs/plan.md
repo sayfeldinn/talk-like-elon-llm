@@ -148,12 +148,14 @@ Final numbers, from `eval/results.json` of the committed run:
 
 | Model | ROUGE-L | Semantic similarity | Perplexity | Size | Tokens/s |
 | --- | --- | --- | --- | --- | --- |
-| base | 0.1201 | 0.2667 | 20.33 | — | 42.0 |
-| fine-tuned | 0.1436 | 0.2701 | 17.19 | 6 443 MB | 40.2 |
-| fine-tuned Q4\_K\_M (CPU) | 0.1405 | 0.2294 | 15.82 | 2 019 MB | 6.2 |
+| base | 0.1145 | 0.2795 | 21.37 | — | 39.8 |
+| fine-tuned | 0.1480 | 0.2247 | 18.02 | 6 443 MB | 37.3 |
+| fine-tuned Q4\_K\_M (CPU) | 0.1451 | 0.2154 | 16.63 | 2 019 MB | 5.5 |
 
-Training: Tesla T4, 90 steps, 2.9 minutes, loss 1.6708, peak VRAM 9.6 GB, 24.3 M trainable
-parameters (0.75 %). The evaluation ran on 25 held-out questions from 6 interviews.
+Training: Tesla T4, 90 steps, 3.1 minutes, loss 1.6919, peak VRAM 9.8 GB, 24.3 M trainable
+parameters (0.75 %). The evaluation ran on 25 held-out questions from 7 interviews of the rebuilt
+dataset (266 train / 22 val / 88 test). ROUGE-L is **+29 % relative** over base; semantic similarity
+drops (voice versus tight topicality — the blind rating adjudicates).
 
 Observations from the runs, kept because the report has to explain them:
 
@@ -170,10 +172,9 @@ Observations from the runs, kept because the report has to explain them:
   penalty, so a request is a few seconds. A Codespace with 2 vCPUs will do better than that relative
   to a 4 GB laptop GPU, but the UI should still expect single-digit tokens per second.
 - **Evaluation questions are picked, not the first N.** The pairs are stored in date order, so the
-  first held-out questions all come from one 2015 interview; with whole interviews on one side of the
-  split (55 test pairs over 6 interviews), that set would describe one conversation rather than the
-  model. The evaluation now excludes 13 of the 55 test pairs — 2 questions that refer to something on
-  screen, 11 whose gold answer contains a transcript editing note — and round-robins across the
-  remaining interviews, so the 25 evaluation questions come from 6 different interviews. Excluded
-  pairs stay in training and test; only the evaluation sample is filtered. `check_dataset.py` warns
-  about both patterns.
+  first held-out questions all come from one 2015 interview and one transcript would dominate the
+  metrics. The evaluation round-robins across interviews (the final run's 25 questions come from 7)
+  and guards against 2 artifact classes: questions that refer to something on screen, and gold
+  answers that contain a transcript editing note. On the first dataset the guard excluded 13 of 55
+  test pairs; Moatasem's rebuilt dataset removes both classes at the source, so on the final run the
+  guard excluded **0 of 88**. `check_dataset.py` warns about both patterns.
